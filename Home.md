@@ -10,7 +10,7 @@ This project is a part of the [Codebasics Resume Project Challenge](https://code
 **[View Dashboard](https://app.powerbi.com/view?r=eyJrIjoiZDFhMmI5MWUtZDUzNi00M2Q2LWE3YzItYzRmZmFkZWI0YzJhIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9)**
 
 
-**View Presentation**
+**[Video Presentation](https://youtu.be/8ZxUB6leoLM)**
 
 
 ***
@@ -26,7 +26,7 @@ to launch their bestselling models in India where their market share is less tha
 Bruce Haryali, the chief of AtliQ Motors India wanted to do a detailed market study
 of the existing EV/Hybrid market in India before proceeding further.
 
-As a Data Analyst, I analyzed the Indian EV market and provided insights to the company so that they could take an informed decision.
+As a Data Analyst, I analyzed the Indian EV market and provided insights to the company so they could take an informed decision.
 
 
 ***
@@ -93,7 +93,7 @@ This dashboard Mainly contains 4 Pages
 
 ## Business Questions
 
-They have provided some business questions that I have to answer, this is basically for detailed market research. You can check my presentation pdf for all the answers also you can watch my presentation on LinkedIn.
+They have provided some business questions that I have to answer, this is basically for detailed market research. You can check my presentation pdf for all the answers also you can watch my presentation on [LinkedIn](https://www.linkedin.com/in/akash-singh-dataanalyst/).
 
 
 ***
